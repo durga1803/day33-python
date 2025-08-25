@@ -1,0 +1,12 @@
+[
+    {
+        "id": 101,
+        "name": "Mr. Ramesh",
+        "subject": "Math"
+    },
+    {
+        "id": 102,
+        "name": "Ms. Priya",
+        "subject": "Science"
+    }
+]
